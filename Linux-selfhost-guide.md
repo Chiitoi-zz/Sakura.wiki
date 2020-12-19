@@ -7,8 +7,6 @@ As of writing this, Sakura is confirmed to work on the following operating syste
 * Install PostgreSQL
 * Clone the repository using `git clone https://github.com/Chiitoi/Sakura.git`
 * Create a file with the name `.env` (right in the project folder) with the following variables:
-
-    * `DEFAULT_PREFIX=` with a default prefix of your choosing
     * `LOG_CHANNEL_ID=` with the channel ID to log server join and leaves 
     * `MAX_PORTALS=` with the max number of servers you'd like to have on your bot (~50)
     * `OWNER_ID=` with your user ID
