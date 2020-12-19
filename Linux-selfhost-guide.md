@@ -16,6 +16,6 @@ As of writing this, Sakura is confirmed to work on the following operating syste
 * Edit the `username`, `password`, and `database` property values in `ormconfig.example.json` file and save it as **ormconfig.json**
 * Run `npm run build` to build the project
 * Run `npm run start` to start the bot
-* Invite Sakura to your server once the bot is up and running*
+* Invite Sakura to your server once the bot is up and running
 
 That's it.
