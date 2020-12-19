@@ -16,7 +16,7 @@ As of writing this, Sakura is confirmed to work on the following operating syste
 * Edit the `username`, `password`, and `database` property values in `ormconfig.example.json` file and save it as **ormconfig.json**
 * Run `npm run build` to build the project
 * Run the bot either using `npm run start` or with [PM2](https://pm2.keymetrics.io/)
-    * If using PM2, run `pm2 start dist/bot.js --node-args="-r dotenv/config" -name=Sakura` to save the process
+    * If using PM2, run `pm2 start dist/bot.js --node-args="-r dotenv/config" --name="Sakura"` to save the process
     * **NOTE:** Restart the bot once a week (to reset the priority counter)
 * Invite Sakura to your server once the bot is up and running
 
