@@ -19,3 +19,8 @@ As of writing this, Sakura is confirmed to work on the following operating syste
 * Invite Sakura to your server once the bot is up and running
 
 That's it.
+
+# To update
+* Run `git pull`
+* Run `npm run build`
+* Run `npm run start` or `pm2 restart ...` (if using PM2)
