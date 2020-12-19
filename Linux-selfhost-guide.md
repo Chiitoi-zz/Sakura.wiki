@@ -1,0 +1,21 @@
+# Operating systems
+As of writing this, Sakura is confirmed to work on the following operating systems:
+* Ubuntu 20.04 x64
+
+# Setting up
+* Install Node.js (v12.0.0 or newer is required)
+* Install PostgreSQL
+* Clone the repository using `git clone https://github.com/Chiitoi/Sakura.git`
+* Create a file with the name `.env` (right in the project folder) with the following variables:
+
+    * `DEFAULT_PREFIX=` with a default prefix of your choosing
+    * `LOG_CHANNEL_ID=` with the channel ID to log server join and leaves 
+    * `MAX_PORTALS=` with the max number of servers you'd like to have on your bot (~50)
+    * `OWNER_ID=` with your user ID
+    * `TOKEN=` with your bot token
+* Edit the `username`, `password`, and `database` property values in `ormconfig.example.json` file and save it as **ormconfig.json**
+* Run `npm run build` to build the project
+* Run `npm run start` to start the bot
+* Invite Sakura to your server once the bot is up and running*
+
+That's it.
