@@ -3,7 +3,7 @@ As of writing this, Sakura is confirmed to work on the following operating syste
 * Ubuntu 20.04 x64
 
 # Setting up
-* Install Node.js (v12.0.0 or newer is required)
+* Install Node.js (v14 or newer is required)
 * Install PostgreSQL
 * Clone the repository using `git clone https://github.com/Chiitoi/Sakura.git`
 * Create a file with the name `.env` (right in the project folder) with the following variables:
