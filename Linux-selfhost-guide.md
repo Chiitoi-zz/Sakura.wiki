@@ -12,6 +12,7 @@ As of writing this, Sakura is confirmed to work on the following operating syste
     * `OWNER_ID=` with your user ID
     * `TOKEN=` with your bot token
 * Edit the `username`, `password`, and `database` property values in `ormconfig.example.json` file and save it as **ormconfig.json**
+* Run `npm install` to install all dependencies
 * Run `npm run build` to build the project
 * Run the bot either using `npm run start` or with [PM2](https://pm2.keymetrics.io/)
     * If using PM2, run `pm2 start dist/bot.js --node-args="-r dotenv/config" --name="Sakura"` to save the process
