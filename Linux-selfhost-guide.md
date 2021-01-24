@@ -1,3 +1,6 @@
+# Just a heads-up
+Sakura was designed to intended to be run on a VPS. You are more than welcome to try and selfhost Sakura on free platforms such as Glitch and Repl.it; however, I have not tried it myself and do not plan to. As I don't know how things work on those platforms, I am unable to provide support for them. 
+
 # Operating systems
 Sakura works with the following operating systems:
 
