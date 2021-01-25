@@ -69,8 +69,8 @@ $ psql
 ```
 
 ```shell-session
-sakura=# ALTER USER sakura WITH PASSWORD 'petals';
-sakura=# \q
+postgres=# ALTER USER sakura WITH PASSWORD 'petals';
+postgres=# \q
 ```
 
 Now, logout back to your user account in the root folder using:
