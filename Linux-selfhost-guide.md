@@ -89,6 +89,10 @@ Clone the repository using:
 $ git clone https://github.com/Chiitoi/Sakura.git
 ```
 ## 2. The ".env" file
+Let's navigate into our cloned repository with:
+```shell-session
+$ cd Sakura (or whatever you called the folder)
+```
 
 Now, we'll need to create a file with a few enviroment variables. Create a `.env` file with:
 ```shell-session
