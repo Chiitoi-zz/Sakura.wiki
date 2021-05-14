@@ -104,13 +104,15 @@ At this point, you'll see a blank editor. Enter the following:
 LOG_CHANNEL_ID=111
 MAX_PORTALS=222
 OWNER_ID=333
-TOKEN=444
+STATUS=444
+TOKEN=555
 ```
 Replace:
 - `111` with the channel ID that you want to log portal joins, portal leaves, and rate limit events with.
 - `MAX_PORTALS` with number of portals you'd like to have with your instance of Sakura **(Please keep it below 50 to minimize issues. You may go higher, but 50 is a safe number.)**
 - `333` with your user ID (you are the owner)
-- `444` with your bot token
+- `444` with either `online`, `dnd`, `idle`, or `invisible`
+- `555` with your bot token
 
 Once done, type (CTRL + X on Windows or COMMAND + X on Mac) to exit. Type `y` to save, keep the file name as `.env`, and press enter.
 
