@@ -101,18 +101,20 @@ $ nano .env
 
 At this point, you'll see a blank editor. Enter the following:
 ```shell-session
-LOG_CHANNEL_ID=111
-MAX_PORTALS=222
-OWNER_ID=333
-STATUS=444
-TOKEN=555
+INTERVAL=111
+LOG_CHANNEL_ID=222
+MAX_PORTALS=333
+OWNER_ID=444
+STATUS=555
+TOKEN=666
 ```
 Replace:
-- `111` with the channel ID that you want to log portal joins, portal leaves, and rate limit events with.
-- `MAX_PORTALS` with number of portals you'd like to have with your instance of Sakura **(Please keep it below 50 to minimize issues. You may go higher, but 50 is a safe number.)**
-- `333` with your user ID (you are the owner)
-- `444` with either `online`, `dnd`, `idle`, or `invisible`
-- `555` with your bot token
+- `111` with a positive integer (that is a multiple of 100). **NOTE: LOWER=FASTER; however, too low of an integer will result in rate limits easily. 1000 is a good number to go for.**
+- `222` with the channel ID that you want to log portal joins, portal leaves, and rate limit events with.
+- `333` with number of portals you'd like to have with your instance of Sakura **(Please keep it below 50 to minimize issues. You may go higher, but 50 is a safe number.)**
+- `444` with your user ID (you are the owner)
+- `555` with either `online`, `dnd`, `idle`, or `invisible`
+- `666` with your bot token
 
 Once done, type (CTRL + X on Windows or COMMAND + X on Mac) to exit. Type `y` to save, keep the file name as `.env`, and press enter.
 
